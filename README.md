@@ -27,7 +27,10 @@ I'm passionate about building scalable, _distributed systems_, set up _automatio
 
 ## OSS Contributions
 
-- [lighting-sql](https://github.com/ninoCan/lighting-sql): Espanso package for swiftly composing complex SQL queries
+- lighting-sql: swiftly compose complex SQL queries
+  * [Raycast extension](https://github.com/ninoCan/raycast-lighting-sql-extension)
+  * [Espanso package](https://github.com/ninoCan/espanso-lighting-sql)
+- [obsidian-emmet-plugin](https://github.com/ninoCan/obsidian-emmet-plugin) expand [Emmet](https://www.emmet.io/) abbreviations in Obsidian
 - Legesher: contributed to Italian translation of Python keywords
 - ClamAV: correction of a misaligned comment 
 - Oh-my-bash: Added GCP plugin
